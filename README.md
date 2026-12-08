@@ -7,11 +7,7 @@ hi
 <!--START_SECTION:waka-->
 
 ```txt
-TSX          1 hrs 21 mins         ██████████████▓░░░░░░░░░░   58.46 %
-Typescript   0 hrs 15 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.54 %
-Typst        0 hrs 12 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.86 %
-Markdown     0 hrs 11 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.08 %
-Json         0 hrs 6 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
