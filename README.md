@@ -7,7 +7,11 @@ hi
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+Typst        2 hrs 18 mins         ███████████▒░░░░░░░░░░░░░   45.93 %
+Markdown     0 hrs 40 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.19 %
+Typescript   0 hrs 31 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.38 %
+TSX          0 hrs 23 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 %
+Python       0 hrs 12 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 %
 ```
 
 <!--END_SECTION:waka-->
