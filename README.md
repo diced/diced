@@ -7,11 +7,11 @@ hi
 <!--START_SECTION:waka-->
 
 ```txt
-Typst        2 hrs 18 mins         ███████████▒░░░░░░░░░░░░░   45.93 %
-Markdown     0 hrs 40 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.19 %
-Typescript   0 hrs 31 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.38 %
-TSX          0 hrs 23 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 %
-Python       0 hrs 12 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 %
+Typst        2 hrs 15 mins         ██████████████▒░░░░░░░░░░   57.31 %
+Markdown     0 hrs 20 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.68 %
+Python       0 hrs 12 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.14 %
+Text         0 hrs 11 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.81 %
+Typescript   0 hrs 11 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.67 %
 ```
 
 <!--END_SECTION:waka-->
