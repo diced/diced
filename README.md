@@ -7,11 +7,11 @@ hi
 <!--START_SECTION:waka-->
 
 ```txt
-Typescript   4 hrs 41 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.60 %
-TSX          3 hrs 51 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.47 %
-Markdown     3 hrs 50 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.41 %
-Rust         3 hrs 42 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.87 %
-Go           2 hrs 38 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.87 %
+Rust         3 hrs 34 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.22 %
+TSX          3 hrs 30 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.84 %
+Typescript   2 hrs 45 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.02 %
+Markdown     2 hrs 35 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.14 %
+Javascript   2 hrs 2 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   10.34 %
 ```
 
 <!--END_SECTION:waka-->
